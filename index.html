@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header>
+      <div>
+        <h1>Resume Builder</h1>
+        <p>Fill out the form and download your resume as a PDF.</p>
+      </div>
+      <button id="downloadBtn">Download PDF</button>
+    </header>
+
+    <main>
+      <section class="panel panel-form">
+        <h2>Enter your details</h2>
+        <form id="resumeForm">
+          <label>Full Name<input name="fullName" type="text" placeholder="Jane Doe" required /></label>
+          <label>Email<input name="email" type="email" placeholder="jane@example.com" required /></label>
+          <label>Phone<input name="phone" type="tel" placeholder="(123) 456-7890" required /></label>
+          <label>Address<textarea name="address" rows="2" placeholder="123 Main St, City, Country"></textarea></label>
+          <label>Professional Summary<textarea name="summary" rows="4" placeholder="A short summary about you"></textarea></label>
+
+          <div class="field-group">
+            <label>Education 1<input name="education1" type="text" placeholder="B.Sc. in Computer Science, 2025" /></label>
+            <label>Education 2<input name="education2" type="text" placeholder="High School, 2021" /></label>
+          </div>
+
+          <div class="field-group">
+            <label>Experience 1<textarea name="experience1" rows="3" placeholder="Software intern at XYZ"></textarea></label>
+            <label>Experience 2<textarea name="experience2" rows="3" placeholder="Volunteer tutor at ABC"></textarea></label>
+          </div>
+
+          <label>Skills<textarea name="skills" rows="3" placeholder="JavaScript, HTML, CSS, Communication"></textarea></label>
+          <label>Certificates / Awards<textarea name="awards" rows="3" placeholder="Dean’s List, Coding Challenge Winner"></textarea></label>
+        </form>
+      </section>
+
+      <section class="panel panel-preview">
+        <h2>Live Preview</h2>
+        <article id="resumePreview" class="resume-card">
+          <div class="resume-header">
+            <h1 id="previewName">Your Name</h1>
+            <p id="previewContact">Email | Phone | Address</p>
+          </div>
+          <div class="resume-section">
+            <h3>Professional Summary</h3>
+            <p id="previewSummary">A brief professional summary will appear here.</p>
+          </div>
+          <div class="resume-section">
+            <h3>Education</h3>
+            <ul id="previewEducation">
+              <li>B.Sc. in Computer Science, 2025</li>
+            </ul>
+          </div>
+          <div class="resume-section">
+            <h3>Experience</h3>
+            <ul id="previewExperience">
+              <li>Software intern at XYZ</li>
+            </ul>
+          </div>
+          <div class="resume-section">
+            <h3>Skills</h3>
+            <p id="previewSkills">JavaScript, HTML, CSS</p>
+          </div>
+          <div class="resume-section">
+            <h3>Certificates / Awards</h3>
+            <p id="previewAwards">Add your certificates or awards here.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-YcsIPGfWn19+UVcdj4uHmV42KnF6vXW3+3+bK9d62h5T30D8wE7gItx+sK0wIukY2sQfA8U7tK4h6kYk2F2wlg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
